@@ -1,0 +1,36 @@
+word,label,confidence,reason,manually_correct,notes
+अगस्त,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict",yes,proper noun / rare word
+आजकल,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict",yes,proper noun / rare word
+उधार,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict",yes,proper noun / rare word
+उसने,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict",yes,proper noun / rare word
+किलो,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict",yes,proper noun / rare word
+चाहिए,incorrect_spelling,low,"not in dictionary, possible proper noun or rare word",yes,proper noun / rare word
+चौदह,incorrect_spelling,low,"not in dictionary, possible proper noun or rare word",yes,proper noun / rare word
+ज़रूरी,incorrect_spelling,low,"not in dictionary, possible proper noun or rare word",yes,proper noun / rare word
+दिल्ली,incorrect_spelling,low,"not in dictionary, possible proper noun or rare word",yes,proper noun / rare word
+दिवस,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict",yes,proper noun / rare word
+पढ़ाई,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict",yes,proper noun / rare word
+परीक्षा,incorrect_spelling,low,"not in dictionary, possible proper noun or rare word",yes,proper noun / rare word
+प्याज़,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict",yes,proper noun / rare word
+फ़ोन,incorrect_spelling,low,"not in dictionary, possible proper noun or rare word",yes,proper noun / rare word
+बच्चों,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict",yes,proper noun / rare word
+बजे,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict",no,unclear structure
+बाज़ार,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict",yes,proper noun / rare word
+बातें,incorrect_spelling,low,"not in dictionary, possible proper noun or rare word",yes,proper noun / rare word
+बैठे,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict",yes,proper noun / rare word
+मनाया,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict",yes,proper noun / rare word
+मिल,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict",no,unclear structure
+मुझे,incorrect_spelling,low,"not in dictionary, possible proper noun or rare word",yes,proper noun / rare word
+मेरा,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict",yes,proper noun / rare word
+मौसम,incorrect_spelling,low,"not in dictionary, possible proper noun or rare word",yes,proper noun / rare word
+रहते,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict",yes,proper noun / rare word
+रुपये,incorrect_spelling,low,"not in dictionary, possible proper noun or rare word",yes,proper noun / rare word
+रोज़,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict",yes,proper noun / rare word
+रोहन,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict",yes,proper noun / rare word
+लोग,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict",no,unclear structure
+सस्ता,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict",yes,proper noun / rare word
+सामान,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict",yes,proper noun / rare word
+सुबह,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict",yes,proper noun / rare word
+स्वतंत्रता,incorrect_spelling,low,"not in dictionary, possible proper noun or rare word",yes,proper noun / rare word
+हज़ार,incorrect_spelling,low,"not in dictionary, possible proper noun or rare word",yes,proper noun / rare word
+हमारे,incorrect_spelling,low,"not in dictionary, possible proper noun or rare word",yes,proper noun / rare word

@@ -1,0 +1,16 @@
+Classifier Limitations
+========================================
+
+1. Proper Nouns
+   Words like person names (राहुल, प्रिया) and place names (मुंबई, दिल्ली)
+   are not in the general dictionary. They get classified as low-confidence
+   incorrect even when perfectly spelled. Fix: add a named entity list.
+
+2. Dialectal / Regional Variants
+   Words like 'जावेगा' (Rajasthani for 'जाएगा') are standard in their
+   dialect but absent from Standard Hindi dictionaries. The classifier
+   marks them incorrect. Fix: add dialect-aware wordlists.
+
+3. Compound Words
+   'रेलगाड़ी', 'पानीपूरी' etc. may not appear as single entries in the dict
+   even though they are standard. Morphological decomposition is needed.

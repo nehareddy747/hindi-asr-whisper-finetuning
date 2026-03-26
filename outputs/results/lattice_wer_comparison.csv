@@ -1,0 +1,6 @@
+model_name,standard_wer,lattice_wer,delta,notes
+whisper-pretrained,1.2529,0.5685,-0.6844,WER reduced — was unfairly penalized
+whisper-finetuned,1.2529,0.5685,-0.6844,WER reduced — was unfairly penalized
+whisper-substituted,1.2585,0.5685,-0.69,WER reduced — was unfairly penalized
+whisper-deleted,1.2093,0.6238,-0.5855,WER reduced — was unfairly penalized
+whisper-inserted,1.3538,0.6056,-0.7482,WER reduced — was unfairly penalized

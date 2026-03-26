@@ -1,0 +1,89 @@
+word,label,confidence,reason
+अगस्त,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict"
+अच्छा,correct_spelling,high,dictionary match
+अरब,incorrect_spelling,medium,edit distance 1 from known word — likely typo
+आज,correct_spelling,high,dictionary match
+आजकल,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict"
+आम,correct_spelling,high,dictionary match
+आया,correct_spelling,high,dictionary match
+इंटरव्यू,correct_spelling,medium,English loanword in Devanagari script
+इस,incorrect_spelling,medium,edit distance 1 from known word — likely typo
+उठता,incorrect_spelling,medium,edit distance 1 from known word — likely typo
+उधार,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict"
+उसने,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict"
+एक,correct_spelling,high,dictionary match
+और,correct_spelling,high,dictionary match
+कंप्यूटर,correct_spelling,medium,English loanword in Devanagari script
+करके,incorrect_spelling,medium,edit distance 1 from known word — likely typo
+करते,correct_spelling,high,dictionary match
+करनी,incorrect_spelling,medium,edit distance 1 from known word — likely typo
+कल,correct_spelling,high,dictionary match
+काम,correct_spelling,high,dictionary match
+किलो,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict"
+को,incorrect_spelling,medium,edit distance 1 from known word — likely typo
+गई,correct_spelling,high,dictionary match
+गया,correct_spelling,high,dictionary match
+चला,incorrect_spelling,medium,edit distance 1 from known word — likely typo
+चार,correct_spelling,high,dictionary match
+चाहिए,incorrect_spelling,low,"not in dictionary, possible proper noun or rare word"
+चौदह,incorrect_spelling,low,"not in dictionary, possible proper noun or rare word"
+ज़रूरी,incorrect_spelling,low,"not in dictionary, possible proper noun or rare word"
+ज़्यादा,correct_spelling,high,dictionary match
+जाता,incorrect_spelling,medium,edit distance 1 from known word — likely typo
+जॉब,correct_spelling,medium,English loanword in Devanagari script
+तीन,correct_spelling,high,dictionary match
+थक,incorrect_spelling,medium,edit distance 1 from known word — likely typo
+दस,correct_spelling,high,dictionary match
+दिन,correct_spelling,high,dictionary match
+दिल्ली,incorrect_spelling,low,"not in dictionary, possible proper noun or rare word"
+दिवस,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict"
+देश,incorrect_spelling,medium,edit distance 1 from known word — likely typo
+दो,correct_spelling,high,dictionary match
+नाम,incorrect_spelling,medium,edit distance 1 from known word — likely typo
+पढ़ाई,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict"
+पर,incorrect_spelling,medium,edit distance 1 from known word — likely typo
+परीक्षा,incorrect_spelling,low,"not in dictionary, possible proper noun or rare word"
+पाँच,correct_spelling,high,dictionary match
+प्याज़,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict"
+फ़ोन,incorrect_spelling,low,"not in dictionary, possible proper noun or rare word"
+बच्चे,incorrect_spelling,medium,edit distance 1 from known word — likely typo
+बच्चों,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict"
+बजे,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict"
+बहुत,correct_spelling,high,dictionary match
+बाज़ार,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict"
+बातें,incorrect_spelling,low,"not in dictionary, possible proper noun or rare word"
+बीस,correct_spelling,high,dictionary match
+बैठे,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict"
+मनाया,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict"
+माँगे,correct_spelling,medium,morphological form of 'माँ' + suffix 'गे'
+मिल,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict"
+मुझे,incorrect_spelling,low,"not in dictionary, possible proper noun or rare word"
+में,incorrect_spelling,medium,edit distance 1 from known word — likely typo
+मेरा,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict"
+मैं,correct_spelling,high,dictionary match
+मोबाइल,correct_spelling,medium,English loanword in Devanagari script
+मौसम,incorrect_spelling,low,"not in dictionary, possible proper noun or rare word"
+यह,correct_spelling,high,dictionary match
+रहता,incorrect_spelling,medium,edit distance 1 from known word — likely typo
+रहते,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict"
+रहा,incorrect_spelling,medium,edit distance 1 from known word — likely typo
+रुपये,incorrect_spelling,low,"not in dictionary, possible proper noun or rare word"
+रोज़,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict"
+रोहन,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict"
+लेकर,correct_spelling,medium,morphological form of 'ले' + suffix 'कर'
+लोग,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict"
+वह,correct_spelling,high,dictionary match
+सस्ता,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict"
+सामान,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict"
+साल,correct_spelling,high,dictionary match
+सुबह,incorrect_spelling,low,"edit distance 2 — uncertain, may be valid word not in dict"
+से,incorrect_spelling,medium,edit distance 1 from known word — likely typo
+सौ,correct_spelling,high,dictionary match
+स्वतंत्रता,incorrect_spelling,low,"not in dictionary, possible proper noun or rare word"
+हज़ार,incorrect_spelling,low,"not in dictionary, possible proper noun or rare word"
+हमारे,incorrect_spelling,low,"not in dictionary, possible proper noun or rare word"
+हर,incorrect_spelling,medium,edit distance 1 from known word — likely typo
+हूँ,correct_spelling,high,dictionary match
+है,correct_spelling,high,dictionary match
+हैं,correct_spelling,high,dictionary match
+हो,correct_spelling,high,dictionary match

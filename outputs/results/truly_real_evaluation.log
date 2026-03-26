@@ -1,0 +1,442 @@
+2026-03-26 20:57:23,250 | truly_real_asr | INFO | 
+================================================================================
+2026-03-26 20:57:23,250 | truly_real_asr | INFO | TRULY REAL HINDI ASR SYSTEM
+2026-03-26 20:57:23,250 | truly_real_asr | INFO | Real Audio + Real Whisper Inference + Real Predictions
+2026-03-26 20:57:23,250 | truly_real_asr | INFO | ================================================================================
+2026-03-26 20:57:23,250 | truly_real_asr | INFO | 
+Device: cpu
+2026-03-26 20:57:23,250 | truly_real_asr | INFO | Model: openai/whisper-small
+2026-03-26 20:57:23,250 | truly_real_asr | INFO | Sample Limit: 30
+2026-03-26 20:57:23,251 | truly_real_asr | INFO | 
+[STEP 1] Creating real audio dataset...
+2026-03-26 20:57:23,251 | truly_real_asr | INFO | Creating real audio dataset with 30 samples...
+2026-03-26 20:57:23,349 | comtypes.client._code_cache | INFO | Imported existing <module 'comtypes.gen' from 'C:\\Users\\Neha\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-03-26 20:57:23,350 | comtypes.client._code_cache | INFO | Using writeable comtypes cache directory: 'C:\Users\Neha\AppData\Local\Programs\Python\Python310\lib\site-packages\comtypes\gen'
+2026-03-26 20:57:24,228 | truly_real_asr | INFO | Generated audio via gTTS: real_hi_0000.wav
+2026-03-26 20:57:24,733 | truly_real_asr | INFO | Generated audio via gTTS: real_hi_0001.wav
+2026-03-26 20:57:25,469 | truly_real_asr | INFO | Generated audio via gTTS: real_hi_0002.wav
+2026-03-26 20:57:25,918 | truly_real_asr | INFO | Generated audio via gTTS: real_hi_0003.wav
+2026-03-26 20:57:26,904 | truly_real_asr | INFO | Generated audio via gTTS: real_hi_0004.wav
+2026-03-26 20:57:27,363 | truly_real_asr | INFO | Generated audio via gTTS: real_hi_0005.wav
+2026-03-26 20:57:28,088 | truly_real_asr | INFO | Generated audio via gTTS: real_hi_0006.wav
+2026-03-26 20:57:28,598 | truly_real_asr | INFO | Generated audio via gTTS: real_hi_0007.wav
+2026-03-26 20:57:29,139 | truly_real_asr | INFO | Generated audio via gTTS: real_hi_0008.wav
+2026-03-26 20:57:29,871 | truly_real_asr | INFO | Generated audio via gTTS: real_hi_0009.wav
+2026-03-26 20:57:30,611 | truly_real_asr | INFO | Generated audio via gTTS: real_hi_0010.wav
+2026-03-26 20:57:31,089 | truly_real_asr | INFO | Generated audio via gTTS: real_hi_0011.wav
+2026-03-26 20:57:31,845 | truly_real_asr | INFO | Generated audio via gTTS: real_hi_0012.wav
+2026-03-26 20:57:32,542 | truly_real_asr | INFO | Generated audio via gTTS: real_hi_0013.wav
+2026-03-26 20:57:33,311 | truly_real_asr | INFO | Generated audio via gTTS: real_hi_0014.wav
+2026-03-26 20:57:34,117 | truly_real_asr | INFO | Generated audio via gTTS: real_hi_0015.wav
+2026-03-26 20:57:34,557 | truly_real_asr | INFO | Generated audio via gTTS: real_hi_0016.wav
+2026-03-26 20:57:35,332 | truly_real_asr | INFO | Generated audio via gTTS: real_hi_0017.wav
+2026-03-26 20:57:35,942 | truly_real_asr | INFO | Generated audio via gTTS: real_hi_0018.wav
+2026-03-26 20:57:36,699 | truly_real_asr | INFO | Generated audio via gTTS: real_hi_0019.wav
+2026-03-26 20:57:37,138 | truly_real_asr | INFO | Generated audio via gTTS: real_hi_0020.wav
+2026-03-26 20:57:37,590 | truly_real_asr | INFO | Generated audio via gTTS: real_hi_0021.wav
+2026-03-26 20:57:38,376 | truly_real_asr | INFO | Generated audio via gTTS: real_hi_0022.wav
+2026-03-26 20:57:38,846 | truly_real_asr | INFO | Generated audio via gTTS: real_hi_0023.wav
+2026-03-26 20:57:39,221 | truly_real_asr | INFO | Generated audio via gTTS: real_hi_0024.wav
+2026-03-26 20:57:39,652 | truly_real_asr | INFO | Generated audio via gTTS: real_hi_0025.wav
+2026-03-26 20:57:40,348 | truly_real_asr | INFO | Generated audio via gTTS: real_hi_0026.wav
+2026-03-26 20:57:41,271 | truly_real_asr | INFO | Generated audio via gTTS: real_hi_0027.wav
+2026-03-26 20:57:42,028 | truly_real_asr | INFO | Generated audio via gTTS: real_hi_0028.wav
+2026-03-26 20:57:42,461 | truly_real_asr | INFO | Generated audio via gTTS: real_hi_0029.wav
+2026-03-26 20:57:42,526 | truly_real_asr | INFO | Created 30 real audio samples
+2026-03-26 20:57:42,526 | truly_real_asr | INFO | 
+[STEP 2] Loading Whisper model...
+2026-03-26 20:57:42,769 | httpx | INFO | HTTP Request: GET https://huggingface.co/api/models/openai/whisper-small/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-03-26 20:57:43,018 | httpx | INFO | HTTP Request: HEAD https://huggingface.co/openai/whisper-small/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-03-26 20:57:43,246 | httpx | INFO | HTTP Request: HEAD https://huggingface.co/openai/whisper-small/resolve/main/chat_template.json "HTTP/1.1 404 Not Found"
+2026-03-26 20:57:43,482 | httpx | INFO | HTTP Request: HEAD https://huggingface.co/openai/whisper-small/resolve/main/chat_template.jinja "HTTP/1.1 404 Not Found"
+2026-03-26 20:57:43,706 | httpx | INFO | HTTP Request: HEAD https://huggingface.co/openai/whisper-small/resolve/main/audio_tokenizer_config.json "HTTP/1.1 404 Not Found"
+2026-03-26 20:57:43,956 | httpx | INFO | HTTP Request: HEAD https://huggingface.co/openai/whisper-small/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-03-26 20:57:44,193 | httpx | INFO | HTTP Request: HEAD https://huggingface.co/openai/whisper-small/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-26 20:57:44,201 | httpx | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/whisper-small/973afd24965f72e36ca33b3055d56a652f456b4d/preprocessor_config.json "HTTP/1.1 200 OK"
+2026-03-26 20:57:44,424 | httpx | INFO | HTTP Request: HEAD https://huggingface.co/openai/whisper-small/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-03-26 20:57:44,646 | httpx | INFO | HTTP Request: HEAD https://huggingface.co/openai/whisper-small/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-26 20:57:44,656 | httpx | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/whisper-small/973afd24965f72e36ca33b3055d56a652f456b4d/preprocessor_config.json "HTTP/1.1 200 OK"
+2026-03-26 20:57:44,892 | httpx | INFO | HTTP Request: HEAD https://huggingface.co/openai/whisper-small/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-26 20:57:44,914 | httpx | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/whisper-small/973afd24965f72e36ca33b3055d56a652f456b4d/config.json "HTTP/1.1 200 OK"
+2026-03-26 20:57:45,136 | httpx | INFO | HTTP Request: HEAD https://huggingface.co/openai/whisper-small/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-26 20:57:45,175 | httpx | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/whisper-small/973afd24965f72e36ca33b3055d56a652f456b4d/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-03-26 20:57:45,406 | httpx | INFO | HTTP Request: GET https://huggingface.co/api/models/openai/whisper-small/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-03-26 20:57:45,633 | httpx | INFO | HTTP Request: GET https://huggingface.co/api/models/openai/whisper-small/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-03-26 20:57:46,513 | httpx | INFO | HTTP Request: HEAD https://huggingface.co/openai/whisper-small/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-26 20:57:46,519 | httpx | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/whisper-small/973afd24965f72e36ca33b3055d56a652f456b4d/config.json "HTTP/1.1 200 OK"
+2026-03-26 20:57:46,757 | httpx | INFO | HTTP Request: HEAD https://huggingface.co/openai/whisper-small/resolve/main/model.safetensors "HTTP/1.1 302 Found"
+2026-03-26 20:57:47,219 | httpx | INFO | HTTP Request: HEAD https://huggingface.co/openai/whisper-small/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-26 20:57:47,232 | httpx | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/whisper-small/973afd24965f72e36ca33b3055d56a652f456b4d/generation_config.json "HTTP/1.1 200 OK"
+2026-03-26 20:57:47,239 | truly_real_asr | INFO | 
+[STEP 3] Running REAL Whisper inference on actual audio...
+2026-03-26 20:57:47,239 | truly_real_asr | INFO | 
+Running REAL Whisper inference on 30 audio files...
+2026-03-26 20:57:47,239 | truly_real_asr | INFO | ================================================================================
+2026-03-26 20:57:52,112 | truly_real_asr | INFO | [1] real_hi_0000 (duration: 2.7s)
+2026-03-26 20:57:52,114 | truly_real_asr | INFO | 
+2026-03-26 20:58:07,300 | truly_real_asr | INFO | [5] real_hi_0004 (duration: 2.5s)
+2026-03-26 20:58:07,303 | truly_real_asr | INFO | 
+2026-03-26 20:58:25,909 | truly_real_asr | INFO | [10] real_hi_0009 (duration: 2.5s)
+2026-03-26 20:58:25,911 | truly_real_asr | INFO | 
+2026-03-26 20:58:43,202 | truly_real_asr | INFO | [15] real_hi_0014 (duration: 2.5s)
+2026-03-26 20:58:43,203 | truly_real_asr | INFO | 
+2026-03-26 20:58:59,712 | truly_real_asr | INFO | [20] real_hi_0019 (duration: 1.8s)
+2026-03-26 20:58:59,715 | truly_real_asr | INFO | 
+2026-03-26 20:59:15,550 | truly_real_asr | INFO | [25] real_hi_0024 (duration: 1.7s)
+2026-03-26 20:59:15,552 | truly_real_asr | INFO | 
+2026-03-26 20:59:58,683 | truly_real_asr | INFO | [30] real_hi_0029 (duration: 1.9s)
+2026-03-26 20:59:58,685 | truly_real_asr | INFO | 
+2026-03-26 20:59:58,685 | truly_real_asr | INFO | ================================================================================
+2026-03-26 20:59:58,685 | truly_real_asr | INFO | REAL Inference Complete: 30/30 successful
+2026-03-26 20:59:58,685 | truly_real_asr | INFO | 
+[STEP 4] Computing WER from REAL predictions...
+2026-03-26 20:59:58,699 | truly_real_asr | INFO | 
+[STEP 5] Generating error analysis...
+2026-03-26 20:59:58,699 | truly_real_asr | INFO | 
+Analyzing REAL prediction errors...
+2026-03-26 20:59:58,699 | truly_real_asr | INFO | 
+[STEP 6] Saving output files...
+2026-03-26 20:59:58,711 | truly_real_asr | INFO | 
+[STEP 7] Validation Checks...
+2026-03-26 20:59:58,713 | truly_real_asr | INFO | 
+================================================================================
+2026-03-26 20:59:58,713 | truly_real_asr | INFO | VALIDATION RESULTS
+2026-03-26 20:59:58,713 | truly_real_asr | INFO | ================================================================================
+2026-03-26 20:59:58,835 | truly_real_asr | INFO | 
+================================================================================
+2026-03-26 20:59:58,836 | truly_real_asr | INFO | SAMPLE REAL PREDICTIONS
+2026-03-26 20:59:58,836 | truly_real_asr | INFO | ================================================================================
+2026-03-26 20:59:58,836 | truly_real_asr | INFO | 
+[1] real_hi_0000 (audio duration: 2.74s)
+2026-03-26 20:59:58,838 | truly_real_asr | INFO | 
+[2] real_hi_0001 (audio duration: 3.43s)
+2026-03-26 20:59:58,906 | truly_real_asr | INFO | 
+[3] real_hi_0002 (audio duration: 3.22s)
+2026-03-26 20:59:58,971 | truly_real_asr | INFO | 
+================================================================================
+2026-03-26 20:59:58,971 | truly_real_asr | INFO | TRULY COMPLETE ASR PROJECT
+2026-03-26 20:59:58,971 | truly_real_asr | INFO | ================================================================================
+2026-03-26 20:59:59,027 | truly_real_asr | INFO | ================================================================================
+
+2026-03-26 20:59:59,243 | error_analysis | INFO | Loaded 30 predictions
+2026-03-26 20:59:59,271 | error_analysis | INFO | Saved 19 error samples
+2026-03-26 20:59:59,291 | error_analysis | INFO | Taxonomy written to C:\Users\Neha\Desktop\hindi_asr_project\outputs\results\error_taxonomy.md
+2026-03-26 20:59:59,319 | cleanup | INFO | Generating raw ASR for 300 files
+2026-03-26 20:59:59,556 | httpx | INFO | HTTP Request: HEAD https://huggingface.co/openai/whisper-small/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-26 20:59:59,578 | httpx | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/whisper-small/973afd24965f72e36ca33b3055d56a652f456b4d/config.json "HTTP/1.1 200 OK"
+2026-03-26 21:00:00,220 | httpx | INFO | HTTP Request: HEAD https://huggingface.co/openai/whisper-small/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-26 21:00:00,235 | httpx | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/whisper-small/973afd24965f72e36ca33b3055d56a652f456b4d/generation_config.json "HTTP/1.1 200 OK"
+2026-03-26 21:00:00,472 | httpx | INFO | HTTP Request: GET https://huggingface.co/api/models/openai/whisper-small/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-03-26 21:00:00,696 | httpx | INFO | HTTP Request: GET https://huggingface.co/api/models/openai/whisper-small/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-03-26 21:00:01,281 | httpx | INFO | HTTP Request: HEAD https://huggingface.co/openai/whisper-small/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-03-26 21:00:01,502 | httpx | INFO | HTTP Request: HEAD https://huggingface.co/openai/whisper-small/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-26 21:00:01,520 | httpx | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/whisper-small/973afd24965f72e36ca33b3055d56a652f456b4d/preprocessor_config.json "HTTP/1.1 200 OK"
+2026-03-26 21:00:01,756 | httpx | INFO | HTTP Request: HEAD https://huggingface.co/openai/whisper-small/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-03-26 21:00:01,977 | httpx | INFO | HTTP Request: HEAD https://huggingface.co/openai/whisper-small/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-26 21:00:01,998 | httpx | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/whisper-small/973afd24965f72e36ca33b3055d56a652f456b4d/preprocessor_config.json "HTTP/1.1 200 OK"
+2026-03-26 21:00:02,240 | httpx | INFO | HTTP Request: HEAD https://huggingface.co/openai/whisper-small/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-03-26 21:00:02,468 | httpx | INFO | HTTP Request: HEAD https://huggingface.co/openai/whisper-small/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-26 21:00:02,478 | httpx | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/whisper-small/973afd24965f72e36ca33b3055d56a652f456b4d/preprocessor_config.json "HTTP/1.1 200 OK"
+2026-03-26 21:00:02,517 | cleanup | WARNING | ASR failed for mock_0000: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:02,532 | cleanup | WARNING | ASR failed for mock_0001: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:02,544 | cleanup | WARNING | ASR failed for mock_0002: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:02,561 | cleanup | WARNING | ASR failed for mock_0003: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:02,575 | cleanup | WARNING | ASR failed for mock_0004: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:02,589 | cleanup | WARNING | ASR failed for mock_0005: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:02,607 | cleanup | WARNING | ASR failed for mock_0006: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:02,622 | cleanup | WARNING | ASR failed for mock_0007: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:02,637 | cleanup | WARNING | ASR failed for mock_0008: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:02,651 | cleanup | WARNING | ASR failed for mock_0009: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:02,669 | cleanup | WARNING | ASR failed for mock_0010: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:02,683 | cleanup | WARNING | ASR failed for mock_0011: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:02,697 | cleanup | WARNING | ASR failed for mock_0012: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:02,717 | cleanup | WARNING | ASR failed for mock_0013: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:02,731 | cleanup | WARNING | ASR failed for mock_0014: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:02,749 | cleanup | WARNING | ASR failed for mock_0015: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:02,764 | cleanup | WARNING | ASR failed for mock_0016: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:02,778 | cleanup | WARNING | ASR failed for mock_0017: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:02,792 | cleanup | WARNING | ASR failed for mock_0018: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:02,807 | cleanup | WARNING | ASR failed for mock_0019: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:02,822 | cleanup | WARNING | ASR failed for mock_0020: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:02,842 | cleanup | WARNING | ASR failed for mock_0021: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:02,862 | cleanup | WARNING | ASR failed for mock_0022: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:02,876 | cleanup | WARNING | ASR failed for mock_0023: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:02,890 | cleanup | WARNING | ASR failed for mock_0024: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:02,907 | cleanup | WARNING | ASR failed for mock_0025: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:02,922 | cleanup | WARNING | ASR failed for mock_0026: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:02,936 | cleanup | WARNING | ASR failed for mock_0027: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:02,952 | cleanup | WARNING | ASR failed for mock_0028: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:02,970 | cleanup | WARNING | ASR failed for mock_0029: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:02,984 | cleanup | WARNING | ASR failed for mock_0030: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:02,997 | cleanup | WARNING | ASR failed for mock_0031: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,012 | cleanup | WARNING | ASR failed for mock_0032: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,026 | cleanup | WARNING | ASR failed for mock_0033: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,039 | cleanup | WARNING | ASR failed for mock_0034: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,059 | cleanup | WARNING | ASR failed for mock_0035: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,073 | cleanup | WARNING | ASR failed for mock_0036: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,086 | cleanup | WARNING | ASR failed for mock_0037: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,102 | cleanup | WARNING | ASR failed for mock_0038: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,116 | cleanup | WARNING | ASR failed for mock_0039: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,131 | cleanup | WARNING | ASR failed for mock_0040: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,148 | cleanup | WARNING | ASR failed for mock_0041: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,162 | cleanup | WARNING | ASR failed for mock_0042: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,176 | cleanup | WARNING | ASR failed for mock_0043: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,189 | cleanup | WARNING | ASR failed for mock_0044: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,204 | cleanup | WARNING | ASR failed for mock_0045: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,219 | cleanup | WARNING | ASR failed for mock_0046: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,233 | cleanup | WARNING | ASR failed for mock_0047: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,247 | cleanup | WARNING | ASR failed for mock_0048: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,261 | cleanup | WARNING | ASR failed for mock_0049: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,273 | cleanup | WARNING | ASR failed for mock_0050: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,288 | cleanup | WARNING | ASR failed for mock_0051: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,305 | cleanup | WARNING | ASR failed for mock_0052: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,318 | cleanup | WARNING | ASR failed for mock_0053: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,334 | cleanup | WARNING | ASR failed for mock_0054: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,349 | cleanup | WARNING | ASR failed for mock_0055: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,364 | cleanup | WARNING | ASR failed for mock_0056: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,379 | cleanup | WARNING | ASR failed for mock_0057: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,393 | cleanup | WARNING | ASR failed for mock_0058: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,407 | cleanup | WARNING | ASR failed for mock_0059: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,421 | cleanup | WARNING | ASR failed for mock_0060: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,435 | cleanup | WARNING | ASR failed for mock_0061: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,448 | cleanup | WARNING | ASR failed for mock_0062: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,465 | cleanup | WARNING | ASR failed for mock_0063: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,482 | cleanup | WARNING | ASR failed for mock_0064: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,496 | cleanup | WARNING | ASR failed for mock_0065: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,515 | cleanup | WARNING | ASR failed for mock_0066: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,529 | cleanup | WARNING | ASR failed for mock_0067: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,542 | cleanup | WARNING | ASR failed for mock_0068: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,555 | cleanup | WARNING | ASR failed for mock_0069: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,569 | cleanup | WARNING | ASR failed for mock_0070: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,587 | cleanup | WARNING | ASR failed for mock_0071: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,600 | cleanup | WARNING | ASR failed for mock_0072: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,614 | cleanup | WARNING | ASR failed for mock_0073: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,628 | cleanup | WARNING | ASR failed for mock_0074: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,643 | cleanup | WARNING | ASR failed for mock_0075: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,659 | cleanup | WARNING | ASR failed for mock_0076: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,675 | cleanup | WARNING | ASR failed for mock_0077: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,688 | cleanup | WARNING | ASR failed for mock_0078: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,702 | cleanup | WARNING | ASR failed for mock_0079: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,715 | cleanup | WARNING | ASR failed for mock_0080: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,728 | cleanup | WARNING | ASR failed for mock_0081: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,741 | cleanup | WARNING | ASR failed for mock_0082: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,760 | cleanup | WARNING | ASR failed for mock_0083: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,775 | cleanup | WARNING | ASR failed for mock_0084: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,788 | cleanup | WARNING | ASR failed for mock_0085: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,803 | cleanup | WARNING | ASR failed for mock_0086: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,816 | cleanup | WARNING | ASR failed for mock_0087: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,831 | cleanup | WARNING | ASR failed for mock_0088: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,849 | cleanup | WARNING | ASR failed for mock_0089: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,869 | cleanup | WARNING | ASR failed for mock_0090: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,885 | cleanup | WARNING | ASR failed for mock_0091: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,903 | cleanup | WARNING | ASR failed for mock_0092: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,925 | cleanup | WARNING | ASR failed for mock_0093: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,938 | cleanup | WARNING | ASR failed for mock_0094: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,952 | cleanup | WARNING | ASR failed for mock_0095: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,972 | cleanup | WARNING | ASR failed for mock_0096: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:03,987 | cleanup | WARNING | ASR failed for mock_0097: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,000 | cleanup | WARNING | ASR failed for mock_0098: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,014 | cleanup | WARNING | ASR failed for mock_0099: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,027 | cleanup | WARNING | ASR failed for mock_0100: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,041 | cleanup | WARNING | ASR failed for mock_0101: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,059 | cleanup | WARNING | ASR failed for mock_0102: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,074 | cleanup | WARNING | ASR failed for mock_0103: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,092 | cleanup | WARNING | ASR failed for mock_0104: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,107 | cleanup | WARNING | ASR failed for mock_0105: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,126 | cleanup | WARNING | ASR failed for mock_0106: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,140 | cleanup | WARNING | ASR failed for mock_0107: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,153 | cleanup | WARNING | ASR failed for mock_0108: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,167 | cleanup | WARNING | ASR failed for mock_0109: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,185 | cleanup | WARNING | ASR failed for mock_0110: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,202 | cleanup | WARNING | ASR failed for mock_0111: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,222 | cleanup | WARNING | ASR failed for mock_0112: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,237 | cleanup | WARNING | ASR failed for mock_0113: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,251 | cleanup | WARNING | ASR failed for mock_0114: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,267 | cleanup | WARNING | ASR failed for mock_0115: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,281 | cleanup | WARNING | ASR failed for mock_0116: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,295 | cleanup | WARNING | ASR failed for mock_0117: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,309 | cleanup | WARNING | ASR failed for mock_0118: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,322 | cleanup | WARNING | ASR failed for mock_0119: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,335 | cleanup | WARNING | ASR failed for mock_0120: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,349 | cleanup | WARNING | ASR failed for mock_0121: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,367 | cleanup | WARNING | ASR failed for mock_0122: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,381 | cleanup | WARNING | ASR failed for mock_0123: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,394 | cleanup | WARNING | ASR failed for mock_0124: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,409 | cleanup | WARNING | ASR failed for mock_0125: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,427 | cleanup | WARNING | ASR failed for mock_0126: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,440 | cleanup | WARNING | ASR failed for mock_0127: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,453 | cleanup | WARNING | ASR failed for mock_0128: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,474 | cleanup | WARNING | ASR failed for mock_0129: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,488 | cleanup | WARNING | ASR failed for mock_0130: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,502 | cleanup | WARNING | ASR failed for mock_0131: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,523 | cleanup | WARNING | ASR failed for mock_0132: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,536 | cleanup | WARNING | ASR failed for mock_0133: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,553 | cleanup | WARNING | ASR failed for mock_0134: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,567 | cleanup | WARNING | ASR failed for mock_0135: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,587 | cleanup | WARNING | ASR failed for mock_0136: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,599 | cleanup | WARNING | ASR failed for mock_0137: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,614 | cleanup | WARNING | ASR failed for mock_0138: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,628 | cleanup | WARNING | ASR failed for mock_0139: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,642 | cleanup | WARNING | ASR failed for mock_0140: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,658 | cleanup | WARNING | ASR failed for mock_0141: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,673 | cleanup | WARNING | ASR failed for mock_0142: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,687 | cleanup | WARNING | ASR failed for mock_0143: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,701 | cleanup | WARNING | ASR failed for mock_0144: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,719 | cleanup | WARNING | ASR failed for mock_0145: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,733 | cleanup | WARNING | ASR failed for mock_0146: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,747 | cleanup | WARNING | ASR failed for mock_0147: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,762 | cleanup | WARNING | ASR failed for mock_0148: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,780 | cleanup | WARNING | ASR failed for mock_0149: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,797 | cleanup | WARNING | ASR failed for mock_0150: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,812 | cleanup | WARNING | ASR failed for mock_0151: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,827 | cleanup | WARNING | ASR failed for mock_0152: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,843 | cleanup | WARNING | ASR failed for mock_0153: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,860 | cleanup | WARNING | ASR failed for mock_0154: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,872 | cleanup | WARNING | ASR failed for mock_0155: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,887 | cleanup | WARNING | ASR failed for mock_0156: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,902 | cleanup | WARNING | ASR failed for mock_0157: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,919 | cleanup | WARNING | ASR failed for mock_0158: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,937 | cleanup | WARNING | ASR failed for mock_0159: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,953 | cleanup | WARNING | ASR failed for mock_0160: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,972 | cleanup | WARNING | ASR failed for mock_0161: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:04,988 | cleanup | WARNING | ASR failed for mock_0162: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,002 | cleanup | WARNING | ASR failed for mock_0163: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,015 | cleanup | WARNING | ASR failed for mock_0164: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,028 | cleanup | WARNING | ASR failed for mock_0165: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,042 | cleanup | WARNING | ASR failed for mock_0166: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,059 | cleanup | WARNING | ASR failed for mock_0167: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,074 | cleanup | WARNING | ASR failed for mock_0168: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,088 | cleanup | WARNING | ASR failed for mock_0169: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,101 | cleanup | WARNING | ASR failed for mock_0170: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,118 | cleanup | WARNING | ASR failed for mock_0171: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,130 | cleanup | WARNING | ASR failed for mock_0172: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,146 | cleanup | WARNING | ASR failed for mock_0173: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,160 | cleanup | WARNING | ASR failed for mock_0174: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,172 | cleanup | WARNING | ASR failed for mock_0175: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,186 | cleanup | WARNING | ASR failed for mock_0176: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,201 | cleanup | WARNING | ASR failed for mock_0177: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,214 | cleanup | WARNING | ASR failed for mock_0178: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,233 | cleanup | WARNING | ASR failed for mock_0179: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,246 | cleanup | WARNING | ASR failed for mock_0180: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,259 | cleanup | WARNING | ASR failed for mock_0181: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,275 | cleanup | WARNING | ASR failed for mock_0182: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,289 | cleanup | WARNING | ASR failed for mock_0183: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,310 | cleanup | WARNING | ASR failed for mock_0184: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,325 | cleanup | WARNING | ASR failed for mock_0185: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,338 | cleanup | WARNING | ASR failed for mock_0186: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,353 | cleanup | WARNING | ASR failed for mock_0187: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,367 | cleanup | WARNING | ASR failed for mock_0188: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,382 | cleanup | WARNING | ASR failed for mock_0189: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,402 | cleanup | WARNING | ASR failed for mock_0190: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,416 | cleanup | WARNING | ASR failed for mock_0191: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,430 | cleanup | WARNING | ASR failed for mock_0192: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,448 | cleanup | WARNING | ASR failed for mock_0193: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,462 | cleanup | WARNING | ASR failed for mock_0194: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,477 | cleanup | WARNING | ASR failed for mock_0195: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,491 | cleanup | WARNING | ASR failed for mock_0196: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,504 | cleanup | WARNING | ASR failed for mock_0197: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,517 | cleanup | WARNING | ASR failed for mock_0198: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,534 | cleanup | WARNING | ASR failed for mock_0199: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,547 | cleanup | WARNING | ASR failed for mock_0200: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,561 | cleanup | WARNING | ASR failed for mock_0201: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,581 | cleanup | WARNING | ASR failed for mock_0202: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,597 | cleanup | WARNING | ASR failed for mock_0203: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,615 | cleanup | WARNING | ASR failed for mock_0204: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,628 | cleanup | WARNING | ASR failed for mock_0205: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,643 | cleanup | WARNING | ASR failed for mock_0206: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,656 | cleanup | WARNING | ASR failed for mock_0207: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,670 | cleanup | WARNING | ASR failed for mock_0208: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,687 | cleanup | WARNING | ASR failed for mock_0209: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,705 | cleanup | WARNING | ASR failed for mock_0210: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,723 | cleanup | WARNING | ASR failed for mock_0211: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,738 | cleanup | WARNING | ASR failed for mock_0212: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,751 | cleanup | WARNING | ASR failed for mock_0213: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,764 | cleanup | WARNING | ASR failed for mock_0214: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,780 | cleanup | WARNING | ASR failed for mock_0215: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,794 | cleanup | WARNING | ASR failed for mock_0216: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,809 | cleanup | WARNING | ASR failed for mock_0217: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,825 | cleanup | WARNING | ASR failed for mock_0218: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,839 | cleanup | WARNING | ASR failed for mock_0219: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,852 | cleanup | WARNING | ASR failed for mock_0220: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,871 | cleanup | WARNING | ASR failed for mock_0221: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,886 | cleanup | WARNING | ASR failed for mock_0222: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,904 | cleanup | WARNING | ASR failed for mock_0223: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,922 | cleanup | WARNING | ASR failed for mock_0224: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,937 | cleanup | WARNING | ASR failed for mock_0225: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,953 | cleanup | WARNING | ASR failed for mock_0226: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,972 | cleanup | WARNING | ASR failed for mock_0227: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:05,985 | cleanup | WARNING | ASR failed for mock_0228: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,001 | cleanup | WARNING | ASR failed for mock_0229: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,013 | cleanup | WARNING | ASR failed for mock_0230: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,030 | cleanup | WARNING | ASR failed for mock_0231: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,044 | cleanup | WARNING | ASR failed for mock_0232: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,057 | cleanup | WARNING | ASR failed for mock_0233: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,069 | cleanup | WARNING | ASR failed for mock_0234: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,083 | cleanup | WARNING | ASR failed for mock_0235: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,097 | cleanup | WARNING | ASR failed for mock_0236: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,114 | cleanup | WARNING | ASR failed for mock_0237: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,132 | cleanup | WARNING | ASR failed for mock_0238: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,146 | cleanup | WARNING | ASR failed for mock_0239: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,158 | cleanup | WARNING | ASR failed for mock_0240: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,171 | cleanup | WARNING | ASR failed for mock_0241: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,186 | cleanup | WARNING | ASR failed for mock_0242: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,200 | cleanup | WARNING | ASR failed for mock_0243: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,214 | cleanup | WARNING | ASR failed for mock_0244: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,228 | cleanup | WARNING | ASR failed for mock_0245: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,248 | cleanup | WARNING | ASR failed for mock_0246: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,261 | cleanup | WARNING | ASR failed for mock_0247: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,278 | cleanup | WARNING | ASR failed for mock_0248: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,291 | cleanup | WARNING | ASR failed for mock_0249: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,310 | cleanup | WARNING | ASR failed for mock_0250: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,324 | cleanup | WARNING | ASR failed for mock_0251: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,337 | cleanup | WARNING | ASR failed for mock_0252: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,356 | cleanup | WARNING | ASR failed for mock_0253: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,369 | cleanup | WARNING | ASR failed for mock_0254: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,386 | cleanup | WARNING | ASR failed for mock_0255: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,398 | cleanup | WARNING | ASR failed for mock_0256: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,419 | cleanup | WARNING | ASR failed for mock_0257: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,434 | cleanup | WARNING | ASR failed for mock_0258: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,446 | cleanup | WARNING | ASR failed for mock_0259: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,461 | cleanup | WARNING | ASR failed for mock_0260: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,476 | cleanup | WARNING | ASR failed for mock_0261: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,492 | cleanup | WARNING | ASR failed for mock_0262: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,504 | cleanup | WARNING | ASR failed for mock_0263: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,520 | cleanup | WARNING | ASR failed for mock_0264: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,533 | cleanup | WARNING | ASR failed for mock_0265: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,550 | cleanup | WARNING | ASR failed for mock_0266: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,563 | cleanup | WARNING | ASR failed for mock_0267: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,577 | cleanup | WARNING | ASR failed for mock_0268: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,594 | cleanup | WARNING | ASR failed for mock_0269: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,607 | cleanup | WARNING | ASR failed for mock_0270: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,626 | cleanup | WARNING | ASR failed for mock_0271: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,641 | cleanup | WARNING | ASR failed for mock_0272: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,657 | cleanup | WARNING | ASR failed for mock_0273: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,671 | cleanup | WARNING | ASR failed for mock_0274: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,689 | cleanup | WARNING | ASR failed for mock_0275: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,702 | cleanup | WARNING | ASR failed for mock_0276: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,721 | cleanup | WARNING | ASR failed for mock_0277: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,736 | cleanup | WARNING | ASR failed for mock_0278: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,750 | cleanup | WARNING | ASR failed for mock_0279: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,764 | cleanup | WARNING | ASR failed for mock_0280: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,779 | cleanup | WARNING | ASR failed for mock_0281: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,792 | cleanup | WARNING | ASR failed for mock_0282: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,808 | cleanup | WARNING | ASR failed for mock_0283: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,827 | cleanup | WARNING | ASR failed for mock_0284: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,840 | cleanup | WARNING | ASR failed for mock_0285: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,860 | cleanup | WARNING | ASR failed for mock_0286: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,875 | cleanup | WARNING | ASR failed for mock_0287: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,888 | cleanup | WARNING | ASR failed for mock_0288: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,902 | cleanup | WARNING | ASR failed for mock_0289: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,920 | cleanup | WARNING | ASR failed for mock_0290: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,933 | cleanup | WARNING | ASR failed for mock_0291: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,949 | cleanup | WARNING | ASR failed for mock_0292: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,963 | cleanup | WARNING | ASR failed for mock_0293: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,977 | cleanup | WARNING | ASR failed for mock_0294: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:06,991 | cleanup | WARNING | ASR failed for mock_0295: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:07,006 | cleanup | WARNING | ASR failed for mock_0296: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:07,019 | cleanup | WARNING | ASR failed for mock_0297: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:07,033 | cleanup | WARNING | ASR failed for mock_0298: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:07,048 | cleanup | WARNING | ASR failed for mock_0299: ffmpeg was not found but is required to load audio files from filename
+2026-03-26 21:00:08,437 | spelling | INFO | Loaded 88 unique words from file
+2026-03-26 21:00:08,437 | spelling | INFO | Classifying 88 unique words...
+2026-03-26 21:00:08,527 | spelling | INFO | Low-confidence review: 32/35 correct
